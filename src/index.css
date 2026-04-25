@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@plugin "daisyui/index.js";
+.inpu{
+    &::placeholder{
+        padding-left: 15px;
+        font-size: 18px;
+    }
+    &:focus{
+
+        outline: none;
+    }
+}
